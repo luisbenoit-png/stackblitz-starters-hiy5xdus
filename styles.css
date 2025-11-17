@@ -1,0 +1,21 @@
+.caja-contenedora{
+  height: 490px;
+  background-image:  url("https://img.freepik.com/vector-gratis/dibujos-edificios-ciudad_18591-16158.jpg?size=626&ext=jpg");
+  background-repeat: no-repeat;
+  background-size: 100% 100%;
+ }
+ .seccionkong{
+  display: grid;
+  grid-template-columns: 200px 200px;
+  
+ }
+ .helicoptero{
+  display: grid;
+  grid-template-rows: 200px;
+ }
+ .caja-kong img{
+   width:120%;
+ }
+ .helicoptero img{
+   width: 40%;
+ }
